@@ -1,2 +1,1 @@
-# Sales-Trends-Analysis-main
-Sales-Trends-Analysis-main
+# Salary-Prediction-App
